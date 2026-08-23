@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">  
+<link rel="stylesheet" href="style.css">/head>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MACOKI Digital Ecosystem — Healthcare, Education, Technology and Community">
+<title>MACOKI Digital Ecosystem | Master Portal</title>
+<style>
+:root{--primary:#087152;--primary2:#0b8b69;--dark:#102c24;--text:#17251f;--muted:#63756e;--bg:#f5faf8;--card:#fff;--line:#dce9e4;--soft:#e7f5ef;--danger:#b82c2c;--warning:#d69b18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}a{text-decoration:none;color:inherit}.container{width:min(1150px,92%);margin:auto}
+header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;color:var(--dark)}.logo{width:44px;height:44px;border-radius:13px;background:var(--primary);display:grid;place-items:center;color:#fff;font-weight:900;font-size:23px}.brand b{display:block}.brand small{display:block;color:var(--muted);font-size:10px}.links{display:flex;gap:4px;align-items:center}.links a{padding:9px 10px;border-radius:9px;font-size:13px;font-weight:700;color:#40534d}.links a:hover,.links a.active{background:var(--soft);color:var(--primary)}.menu{display:none;border:0;background:none;font-size:27px}
+.hero{padding:85px 0;background:radial-gradient(circle at 85% 25%,#dff8ee,transparent 35%),linear-gradient(135deg,#f8fffc,#eaf7f2)}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:center}.eyebrow{font-size:12px;letter-spacing:1.6px;font-weight:900;color:var(--primary)}h1{font-size:clamp(40px,6vw,70px);line-height:1.03;margin:12px 0 20px}.hero h1 span{color:var(--primary)}.hero p{font-size:18px;color:var(--muted);max-width:700px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{border:0;border-radius:10px;padding:12px 18px;font-weight:800;cursor:pointer;display:inline-flex;justify-content:center;align-items:center}.primary{background:var(--primary);color:#fff}.secondary{background:var(--soft);color:var(--primary)}.danger{background:var(--danger);color:#fff}.hero-card,.card,.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 12px 35px #16382d0d}.hero-card{padding:35px}.hero-logo{width:76px;height:76px;border-radius:22px;background:var(--soft);display:grid;place-items:center;color:var(--primary);font-size:36px;font-weight:900}.mini{display:flex;gap:25px;margin-top:25px}.mini b{display:block;color:var(--primary);font-size:23px}.mini span{font-size:12px;color:var(--muted)}
+section{padding:75px 0}.section-title{text-align:center;margin-bottom:35px}.section-title h2{font-size:39px;line-height:1.1;margin:8px 0}.section-title p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{padding:24px;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px #16382d17}.icon{font-size:31px}.card h3{margin:10px 0 6px}.card p{color:var(--muted);font-size:14px}.alt{background:#edf7f3}.two{display:grid;grid-template-columns:1fr 1fr;gap:25px}.panel{padding:28px}.panel h2{margin-top:0}.list{padding-left:20px}.list li{margin:9px 0}.notice{background:#fff8e5;border-left:4px solid var(--warning);padding:14px;border-radius:8px;color:#624e1e}.warn-strong{background:#fdeaea;border-left:4px solid var(--danger);padding:14px;border-radius:8px;color:#5c1c1c;font-weight:700}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.service{padding:20px;border:1px solid var(--line);border-radius:14px;background:#fff}.service strong{color:var(--primary)}
+label{display:block;font-weight:700;margin:13px 0}input,select,textarea{width:100%;padding:12px;margin-top:6px;border:1px solid #cddcd6;border-radius:9px;font:inherit;background:#fff}textarea{min-height:110px;resize:vertical}.success{color:var(--primary);font-weight:800}.hidden{display:none!important}.center{text-align:center}
+.student-dashboard{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.stat{padding:20px;background:#fff;border:1px solid var(--line);border-radius:14px;text-align:center}.stat b{display:block;font-size:28px;color:var(--primary)}
+.search{max-width:600px;margin:0 auto 25px}.library-item{padding:18px;border:1px solid var(--line);background:#fff;border-radius:13px;margin:10px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.library-item small{color:var(--muted);display:block;margin-top:4px}.tag{background:var(--soft);color:var(--primary);font-size:11px;font-weight:800;padding:3px 8px;border-radius:20px}
+.exam-top{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:25px}.answers{display:grid;gap:11px}.answer{border:1px solid #d4e2dc;background:#fff;padding:14px;text-align:left;border-radius:10px;cursor:pointer;font:inherit}.answer.selected{background:var(--soft);border-color:var(--primary)}.exam-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:25px;flex-wrap:wrap}.score{font-size:70px;font-weight:900;color:var(--primary)}.qnav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}.qdot{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:#fff;display:grid;place-items:center;font-size:12px;font-weight:700;cursor:pointer}.qdot.answered{background:var(--soft);border-color:var(--primary);color:var(--primary)}.qdot.current{outline:2px solid var(--primary)}
+.record-row{padding:16px;border:1px solid var(--line);background:#fff;border-radius:12px;margin:10px 0;cursor:pointer}.record-row:hover{border-color:var(--primary)}.record-row b{color:var(--primary)}.record-detail{padding:20px;border:1px solid var(--line);border-radius:14px;background:#fff;margin-top:14px}
+footer{background:var(--dark);color:#d9e9e3;padding:40px 0}.footer-grid{display:flex;justify-content:space-between;gap:25px}.small{font-size:12px;color:#a8beb6}
+@media(max-width:900px){.links{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;padding:12px;flex-direction:column;align-items:stretch;box-shadow:0 15px 30px #0001}.links.open{display:flex}.menu{display:block}.hero-grid,.two{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.student-dashboard{grid-template-columns:repeat(2,1fr)}.service-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,.student-dashboard,.service-grid{grid-template-columns:1fr}.hero{padding:55px 0}.footer-grid{flex-direction:column}section{padding:55px 0}.library-item{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container nav">
+<a href="#home" class="brand"><span class="logo">M</span><span><b>MACOKI</b><small>DIGITAL ECOSYSTEM</small></span></a>
+<button class="menu" id="menuBtn">☰</button>
+<nav class="links" id="navLinks">
+<a href="#home">Home</a><a href="#healthcare">Healthcare</a><a href="#clinic">Clinic</a><a href="#client">Client</a><a href="#education">Education</a><a href="#cbt">CBT</a><a href="#library">Library</a><a href="#notes">Notes</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<main id="home">
+<section class="hero">
+<div class="container hero-grid">
+<div><span class="eyebrow">HEALTHCARE • EDUCATION • TECHNOLOGY • COMMUNITY</span>
+<h1>Welcome to the <span>MACOKI Digital Ecosystem</span></h1>
+<p>A central digital hub connecting MACOKI healthcare, clinic and maternity services, client services, education, CBT examinations, digital library and study resources.</p>
+<div class="actions"><a class="btn primary" href="#education">Explore Education</a><a class="btn secondary" href="#healthcare">Explore Healthcare</a></div>
+</div>
+<div class="hero-card"><div class="hero-logo">M</div><h2>MACOKI MASTER PORTAL</h2><p>Your central gateway to the MACOKI digital ecosystem.</p><div class="mini"><span><b>8+</b>Modules</span><span><b>100+</b>CBT-ready</span><span><b>24/7</b>Digital access</span></div></div>
+</div>
+</section>
+
+<section>
+<div class="container"><div class="section-title"><span class="eyebrow">ECOSYSTEM</span><h2>Everything connected in one place</h2><p>Select a service to jump directly to its module.</p></div>
+<div class="grid">
+<a class="card" href="#healthcare"><span class="icon">🏥</span><h3>MACOKI Healthcare</h3><p>Health information, prevention and community health resources.</p></a>
+<a class="card" href="#clinic"><span class="icon">🏠</span><h3>Clinic & Maternity</h3><p>Clinic services, maternity information and referral guidance.</p></a>
+<a class="card" href="#client"><span class="icon">👤</span><h3>Client Portal</h3><p>Client registration and records demo.</p></a>
+<a class="card" href="#education"><span class="icon">🎓</span><h3>Education</h3><p>Student profile, courses, results and academic tools.</p></a>
+<a class="card" href="#cbt"><span class="icon">📝</span><h3>CBT Examination</h3><p>Timed MCQ tests with automatic scoring.</p></a>
+<a class="card" href="#library"><span class="icon">📚</span><h3>Digital Library</h3><p>Searchable catalogue of authorised resources.</p></a>
+<a class="card" href="#notes"><span class="icon">📖</span><h3>Study Notes</h3><p>Organised public health and learning notes.</p></a>
+<a class="card" href="#projects"><span class="icon">💻</span><h3>Projects</h3><p>Directory for other MACOKI digital projects.</p></a>
+</div></div>
+</section>
+
+<section id="healthcare" class="alt"><div class="container">
+<div class="section-title"><span class="eyebrow">HEALTHCARE</span><h2>MACOKI Healthcare</h2><p>Health education, prevention and community-oriented resources.</p></div>
+<div class="grid">
+<div class="card"><span class="icon">🛡️</span><h3>Preventive Healthcare</h3><p>Health promotion, screening awareness and disease-prevention education.</p></div>
+<div class="card"><span class="icon">🌍</span><h3>Community Health</h3><p>Community health education, outreach planning and referral information.</p></div>
+<div class="card"><span class="icon">👶</span><h3>Maternal & Child Health</h3><p>Educational resources covering antenatal, postnatal, child health and immunisation awareness.</p></div>
+<div class="card"><span class="icon">📊</span><h3>Public Health</h3><p>Epidemiology, environmental health, health promotion and population health resources.</p></div>
+</div></div></section>
+
+<section id="clinic"><div class="container">
+<div class="section-title"><span class="eyebrow">CLINIC</span><h2>MACOKI Clinic & Maternity Home</h2><p>Professional clinic information and service presentation.</p></div>
+<div class="service-grid">
+<div class="service"><strong>🩺 Clinic Services</strong><p>General consultation, health education, preventive services and appropriate referral.</p></div>
+<div class="service"><strong>🤰 Maternity Services</strong><p>Antenatal, postnatal and maternity information. Emergency cases require prompt professional care.</p></div>
+<div class="service"><strong>🔬 Diagnostics</strong><p>Present verified laboratory and diagnostic services offered by the facility.</p></div>
+<div class="service"><strong>💊 Pharmacy</strong><p>Add verified pharmacy information and medicine-management services.</p></div>
+<div class="service"><strong>🧼 Infection Prevention</strong><p>Display infection-prevention and patient-safety information.</p></div>
+<div class="service"><strong>📞 Referral</strong><p>Provide verified referral and emergency contact pathways.</p></div>
+</div>
+<div class="notice" style="margin-top:20px">
+  <strong>MACOKI Clinic & Maternity Home</strong><br><br>
+  📧 <strong>Email:</strong> macokiclinicandmaternityhome@gmail.com<br><br>
+  🕐 <strong>Opening Hours:</strong> 8:00 AM – 8:30 PM<br><br>
+  🏥 <strong>Services:</strong> Clinic Services • Maternity • Community Health • Public Health • Diagnostics • Pharmacy • Nursing & Midwifery • Preventive Healthcare • Rehabilitation • Referral Services<br><br>
+  📍 <strong>Address:</strong> No. 4 Afaukwu Autonomous Community, Ikwuano LGA, Abia State<br><br>
+  ☎️ <strong>Telephone:</strong> 07053477686 / 09037277433
+</div>
+</div></section>
+
+<section id="client" class="alt"><div class="container">
+<div class="section-title"><span class="eyebrow">CLIENT SERVICES</span><h2>MACOKI Client & Records Portal</h2><p>Register clients and manage basic demo records — everything stays in this browser only.</p></div>
+<div class="warn-strong">⚠️ This is a front-end demo only. Records are stored in this browser's local storage, are NOT encrypted, NOT backed up, and are NOT a substitute for a real clinical records system. Do not enter real patients' diagnoses, test results, or other confidential health information here. A production system needs a secure server, database, encryption, and NDPR/HIPAA-appropriate access controls.</div>
+<div class="two" style="margin-top:20px">
+<form class="panel" id="clientForm"><h2>New Client / Record</h2>
+<label>Full Name<input id="clientName" required></label>
+<label>Email<input id="clientEmail" type="email"></label>
+<label>Phone<input id="clientPhone" required></label>
+<label>Service<select id="clientService"><option>General enquiry</option><option>Appointment request</option><option>Antenatal care</option><option>Postnatal care</option><option>Health education</option><option>Referral information</option></select></label>
+<label>Notes (non-confidential only)<textarea id="clientNotes" placeholder="e.g. Follow-up visit scheduled"></textarea></label>
+<button class="btn primary" type="submit">Save Record</button>
+<p id="clientMsg" class="success"></p>
+</form>
+<div class="panel">
+<h2>Saved Records (<span id="recordCount">0</span>)</h2>
+<div class="search"><input id="recordSearch" placeholder="Search by name or phone..." style="margin-top:0"></div>
+<div id="recordList"></div>
+<div id="recordDetail"></div>
+</div>
+</div>
+</div></section>
+
+<section id="education"><div class="container">
+<div class="section-title"><span class="eyebrow">EDUCATION</span><h2>MACOKI Education Portal</h2><p>Student learning, academic tools and progress tracking.</p></div>
+<div class="student-dashboard"><div class="stat"><b>01</b><span>Student Profile</span></div><div class="stat"><b>12</b><span>Demo Courses</span></div><div class="stat"><b>100+</b><span>CBT Questions</span></div><div class="stat"><b>4.00</b><span>Example CGPA</span></div></div>
+<div class="two" style="margin-top:25px"><div class="panel"><h2>Student Profile</h2><form id="studentForm"><label>Student Name<input id="studentName" placeholder="Enter student name"></label><label>Student ID<input id="studentId" placeholder="e.g. MAC/2026/001"></label><label>Programme<input id="studentProgramme" placeholder="Programme"></label><label>Level<select id="studentLevel"><option>100 Level</option><option>200 Level</option><option>300 Level</option><option>400 Level</option><option>500 Level</option></select></label><button class="btn primary">Save Student Profile</button></form><p id="studentMsg" class="success"></p></div>
+<div class="panel"><h2>CGPA Calculator</h2><p>Enter total quality points and total credit units.</p><label>Total Quality Points<input type="number" id="qp" min="0" step="0.01"></label><label>Total Credit Units<input type="number" id="cu" min="1" step="1"></label><button class="btn primary" id="calcCgpa">Calculate CGPA</button><h3 id="cgpaResult"></h3></div></div>
+</div></section>
+
+<section id="cbt" class="alt"><div class="container">
+<div class="section-title"><span class="eyebrow">ONLINE EXAMINATION</span><h2>MACOKI CBT System</h2><p>Fully functional demonstration with timer, navigation and automatic scoring.</p></div>
+<div id="cbtStart" class="panel center"><h2>Public Health CBT</h2><p>10 sample questions are included below. Replace the <code>questionBank</code> array in the script with your authorised curriculum question bank.</p><button class="btn primary" id="startCbt">Start Examination</button></div>
+<div id="cbtExam" class="panel hidden">
+<div class="exam-top"><b>Question <span id="qNo">1</span>/<span id="qTotal">10</span></b><strong>Time: <span id="timer">10:00</span></strong></div>
+<div class="qnav" id="qNav"></div>
+<h2 id="qText"></h2>
+<div id="answers" class="answers"></div>
+<div class="exam-actions"><button class="btn secondary" id="prevQ">Previous</button><button class="btn primary" id="nextQ">Next</button><button class="btn danger hidden" id="submitCbt">Submit</button></div>
+</div>
+<div id="cbtResult" class="panel center hidden"><h2>CBT Result</h2><div id="resultScore" class="score"></div><p id="resultText"></p><button class="btn primary" id="restartCbt">Take Again</button></div>
+</div></section>
+
+<section id="library"><div class="container">
+<div class="section-title"><span class="eyebrow">DIGITAL LIBRARY</span><h2>MACOKI Digital Library</h2><p>Search and organise resources that you own, have permission to distribute, or that are legally open-access.</p></div>
+<div class="search"><input id="librarySearch" placeholder="Search textbooks, notes, past questions..."></div>
+<div id="libraryList"></div>
+<div class="panel" style="margin-top:20px"><h2>Add a Resource</h2>
+<label>Title<input id="libTitle" placeholder="Resource title"></label>
+<label>Category<select id="libCategory"><option>Textbook</option><option>Lecture Note</option><option>Past Question</option><option>Guideline</option><option>Other</option></select></label>
+<label>Link (URL to a source you have rights to share)<input id="libLink" placeholder="https://..."></label>
+<button class="btn primary" id="addLibItem">Add Resource</button>
+</div>
+<div class="notice" style="margin-top:20px">Only add textbooks, PDFs, past questions or other materials that you own, have permission to distribute, or that are legally public-domain/openly licensed. The starter entries below link only to official, freely published sources (WHO, NOUN) — verify each link still applies before relying on it.</div>
+</div></section>
+
+<section id="notes" class="alt"><div class="container">
+<div class="section-title"><span class="eyebrow">STUDY NOTES</span><h2>MACOKI Study Notes</h2><p>Organised learning topics.</p></div>
+<div class="grid">
+<div class="card"><h3>🦠 Epidemiology</h3><p>Measures of disease occurrence, study designs, surveillance and outbreak concepts.</p></div>
+<div class="card"><h3>🌿 Environmental Health</h3><p>Water, sanitation, waste management, occupational and environmental hazards.</p></div>
+<div class="card"><h3>👥 Community Health</h3><p>Community diagnosis, mobilisation, participation and primary healthcare.</p></div>
+<div class="card"><h3>📢 Health Promotion</h3><p>Health education, behaviour change, prevention and population wellbeing.</p></div>
+<div class="card"><h3>💻 HMIS</h3><p>Health information systems, data quality, reporting and use of health data.</p></div>
+<div class="card"><h3>⚖️ Public Health Law</h3><p>Legal and regulatory concepts relevant to public health practice.</p></div>
+<div class="card"><h3>🩹 First Aid</h3><p>Basic first-aid concepts, emergency recognition and referral principles.</p></div>
+<div class="card"><h3>🧼 IPC</h3><p>Infection prevention and control principles for safer healthcare.</p></div>
+</div></div></section>
+
+<section id="projects"><div class="container">
+<div class="section-title"><span class="eyebrow">MACOKI PROJECTS</span><h2>Digital Project Directory</h2><p>Connect your deployed MACOKI websites here.</p></div>
+<div class="grid">
+<div class="card"><span class="icon">🏥</span><h3>MACOKI Healthcare</h3><p>Add your deployed URL.</p><button class="btn secondary" onclick="editLink(this,'healthcare')">Set Link</button></div>
+<div class="card"><span class="icon">🏠</span><h3>MACOKI Clinic</h3><p>Add your deployed clinic URL.</p><button class="btn secondary" onclick="editLink(this,'clinic')">Set Link</button></div>
+<div class="card"><span class="icon">🎓</span><
